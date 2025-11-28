@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #181823;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+header > h1 {
+  color: white;
+  font-size: 20px;
+}
+
+#connectBtn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #2b6cb0;
+  color: white;
+  cursor: pointer;
+}
+
+.score-board {
+  margin: 10px auto;
+  border: 2px solid #ffffff33;
+  padding: 12px;
+  width: 360px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.badge {
+  background: #E2584D;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.result {
+  margin-top: 16px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.choices {
+  margin: 30px 0;
+  text-align: center;
+}
+
+.choice {
+  border: 3px solid white;
+  border-radius: 50%;
+  width: 96px;
+  height: 96px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 15px;
+  transition: transform 0.15s ease;
+  cursor: pointer;
+  background: #ffffff08;
+}
+
+.choice img {
+  width: 56px;
+  height: 56px;
+  pointer-events: none;
+}
+
+.choice:active {
+  transform: scale(0.95);
+}
+
+#action-msg {
+  text-align: center;
+  margin-top: 8px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RPS Game (Web3)</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Ethers.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.9.0/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Rock • Paper • Scissors (BSC Testnet)</h1>
+    <button id="connectBtn">Connect Wallet</button>
+    <span id="account"></span>
+  </header>
+
+  <div class="score-board">
+    <div id="user-label" class="badge">you</div>
+    <div id="contract-label" class="badge">contract</div>
+    <div>Bet: <span id="bet-amt">—</span> BNB</div>
+    <div>Contract balance: <span id="contract-balance">—</span> BNB</div>
+  </div>
+
+  <div class="result">
+    <p id="result-text">Make your move.</p>
+  </div>
+
+  <div class="choices">
+    <div class="choice" id="r" data-move="0"><img src="images/rock.png" alt="Rock" /></div>
+    <div class="choice" id="p" data-move="1"><img src="images/paper.png" alt="Paper" /></div>
+    <div class="choice" id="s" data-move="2"><img src="images/scissors.png" alt="Scissors" /></div>
+  </div>
+
+  <p id="action-msg">Click an icon to play (you will confirm a transaction in MetaMask).</p>
+
+  <script src="app.js" charset="utf-8"></script>
+</body>
+</html>
